@@ -1,0 +1,19 @@
+# Node modules
+frontend/node_modules/
+
+# Build output
+frontend/build/
+
+# Python
+__pycache__/
+*.pyc
+
+# Model files
+model.pkl
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
